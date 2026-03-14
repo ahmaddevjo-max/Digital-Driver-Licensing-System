@@ -1,0 +1,69 @@
+## Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+msbuild.log
+msbuild.files
+msbuild.cache
+
+## Visual Studio cache / user files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.csproj.user
+*.dbmdl
+*.jfm
+*.pfx
+*.publishsettings
+*.code-coverage
+*.psess
+*.vsp
+*.vspx
+*.sap
+*.ncb
+*.opendb
+*.VC.db
+*.ilk
+*.exp
+*.pdb
+*.cache
+*.iobj
+*.ipdb
+
+## ReSharper / Rider / Test results
+_ReSharper*/
+*.[Rr]e[Ss]harper
+TestResults/
+[Tt]est[Rr]esult*/
+
+## NuGet
+*.nupkg
+*.snupkg
+**/packages/*
+!**/packages/build/
+*.nuget.props
+*.nuget.targets
+
+## Local DB / backups / migration scripts
+*.mdf
+*.ldf
+*.bak
+*.dacpac
+Migrate-DriveCore.ps1
+
+## OS & editors
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
